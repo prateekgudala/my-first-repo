@@ -1,0 +1,196 @@
+
+
+body::before {
+  content: "hello";                    
+  position: fixed;                
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url("https://www.heritagetimes.in/wp-content/uploads/2020/01/constitution-of-india-2.jpg"); /* replace with your image path */
+  background-size: cover;         
+  background-position: center;    
+  background-repeat: no-repeat;   
+  opacity: 0.5;                  
+  z-index: -1;                    
+  pointer-events: none;           
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.6;
+    background-color: #cbb8b8;
+  
+  }
+  
+  
+  html {
+    scroll-behavior: smooth;
+  }
+ 
+    header {
+        background-color: #FF9933; 
+        color: rgb(13, 13, 13);
+        padding: 20px 50px 10px 10px ;
+        display:flex;
+        justify-content: space-between;
+        
+        align-items: center;
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+      }
+      header nav a {
+        color: rgb(255, 255, 255);
+        text-decoration:underlined;
+        font-weight: 1000;
+        transition: 0.3s;
+      }
+      header nav {
+        display: flex; 
+        gap: 50px;
+        text-decoration:wavy;
+      }
+      nav :hover{
+        text-decoration: underline;
+        color: aqua;
+      }
+      section {
+        max-width:900px;
+        margin:60px auto;
+      }
+      section#framework {
+        padding: 50px 50px;
+        background-color: #bca35f; 
+        text-align: center;
+        border-radius: 10px;
+      }
+      
+      
+      section#framework h2 {
+        font-size: 32px;
+        color: #002868; 
+        margin-bottom: 15px;
+      }
+      
+      section#framework p {
+        font-size: 18px;
+        max-width: 1000px;
+        margin: 0 auto 10px;
+      }
+      section#rights {
+        padding: 60px 50px;
+        background-color: #E8F5E9;
+        text-align: center; 
+      }
+      
+      section#rights h2 {
+        font-size: 30px;
+        color: #002868;
+        margin-bottom: 40px;
+        border-bottom: 5px solid #138808; 
+        display: inline-block;
+        padding-bottom: 5px;
+      }
+      p{
+        padding-bottom: 15px;
+      }
+      
+      section#rights ul {
+        max-width:1000px;
+        margin:0 auto;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 20px;
+        list-style:none;
+        
+      }
+      
+      
+      section#rights ul li {
+        background-color: rgb(88, 206, 229);
+        color: rgb(0, 0, 0);
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0px 3px 8px  rgba(171, 6, 6, 0.1);
+        text-align: center;
+        transition: transform 0.3s, box-shadow 0.3s;
+      }
+      
+      section#rights ul li:hover {
+        transform: translateY(-15px);
+        box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+      }
+      section#duties{
+        padding:60px 60px;
+        background-color: aqua;
+       
+
+      }
+      section#duties h2{
+        
+        font-size: 30px;
+        color: #000000;
+        margin-bottom: 40px;
+        border-bottom: 5px solid #ff0000; 
+        display: inline-block;
+        padding-bottom: 5px;
+
+      }
+      
+
+      section#duties ul{
+        max-width:1000px;
+        margin:0 auto;
+        display: grid;
+        
+        gap: 20px;
+        list-style:none;
+      }
+      section#duties ul li {
+        background-color: rgb(88, 206, 229);
+        color: rgb(0, 0, 0);
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0px 3px 8px  rgba(171, 6, 6, 0.1);
+        text-align: center;
+        transition: transform 0.3s, box-shadow 0.3s;
+      }
+      section#duties ul li:hover {
+        transform: translateY(-15px);
+        box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+      }
+     
+      
+        section#roles {
+          padding: 60px 50px;
+          background-color: #a260ac; /* light purple */
+        }
+        
+        section#roles h2 {
+          font-size: 30px;
+          color: #002868;
+          margin-bottom: 30px;
+          border-bottom: 2px solid #8E24AA;
+          display: inline-block;
+          padding-bottom: 5px;
+        }
+        
+        section#roles p {
+          background-color: white;
+          padding: 20px;
+          border-radius: 10px;
+          margin-bottom: 20px;
+          box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+        }
+        footer {
+          background-color: #002868; 
+          color: white;
+          text-align: center;
+          padding: 20px 0;
+        }

@@ -1,0 +1,16 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+   cout << "enter a number:";
+    int n;
+    cin >> n;
+    cout << "You entered: " << n << endl;
+    return 0;
+
+}
+
+
+
+
+
